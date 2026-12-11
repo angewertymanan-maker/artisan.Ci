@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Catégories & vendeurs — Nzassa</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,600;12..96,800&family=Work+Sans:wght@400;500;600;700&family=IBM+Plex+Mono:wght@500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+
+<header>
+  <div class="nav">
+    <a href="index.html" class="logo">Nzassa<span>.</span></a>
+    <ul class="nav-links">
+      <li><a href="produits.html" class="active">Catégories</a></li>
+      <li><a href="index.html#comment">Comment ça marche</a></li>
+      <li><a href="boutique.html">Vendeurs</a></li>
+    </ul>
+    <div class="nav-actions">
+      <a href="connexion.html" class="btn btn-line">Se connecter</a>
+      <a href="devenir-vendeur.html" class="btn btn-fill">Vendre sur Nzassa</a>
+    </div>
+    <button class="menu-toggle" aria-label="Ouvrir le menu">☰</button>
+  </div>
+</header>
+
+<section class="page-hero">
+  <div class="wrap">
+    <span class="eyebrow">Recherche</span>
+    <h1>Tous les vendeurs de ton quartier</h1>
+    <p>178 boutiques actives cette semaine à Abidjan.</p>
+  </div>
+</section>
+
+<section style="padding:40px 0 80px;">
+  <div class="wrap">
+
+    <div class="filters-bar">
+      <select>
+        <option>Tous les quartiers</option>
+        <option>Cocody</option>
+        <option>Yopougon</option>
+        <option>Marcory</option>
+        <option>Adjamé</option>
+        <option>Treichville</option>
+      </select>
+      <input type="text" placeholder="Rechercher un produit, un vendeur…" style="flex:1; min-width:200px;">
+      <button class="filter-chip active" data-tab-group="cat-filter">Tous</button>
+      <button class="filter-chip" data-tab-group="cat-filter">Nouba</button>
+      <button class="filter-chip" data-tab-group="cat-filter">Épicerie</button>
+      <button class="filter-chip" data-tab-group="cat-filter">Couture</button>
+      <button class="filter-chip" data-tab-group="cat-filter">Beauté</button>
+      <button class="filter-chip" data-tab-group="cat-filter">Réparation</button>
+    </div>
+
+    <p class="results-count">178 résultats</p>
+
+    <div class="listing-grid">
+
+      <a href="boutique.html" class="listing-card">
+        <div class="listing-photo" style="background:var(--marigold);">🍲</div>
+        <div class="listing-body">
+          <span class="cat-tag">Nouba & Restauration</span>
+          <h3>Chez Aya</h3>
+          <p style="font-size:13px; opacity:0.6; margin-top:4px;">Cocody · ★★★★★ (127)</p>
+          <div class="meta"><span class="price">À partir de 1 000 F</span></div>
+        </div>
+      </a>
+
+      <a href="boutique.html" class="listing-card">
+        <div class="listing-photo" style="background:var(--teal);">🔧</div>
+        <div class="listing-body">
+          <span class="cat-tag">Réparation</span>
+          <h3>Atelier Kouassi</h3>
+          <p style="font-size:13px; opacity:0.6; margin-top:4px;">Adjamé · ★★★★★ (84)</p>
+          <div class="meta"><span class="price">À partir de 2 500 F</span></div>
+        </div>
+      </a>
+
+      <a href="boutique.html" class="listing-card">
+        <div class="listing-photo" style="background:var(--magenta);">🧵</div>
+        <div class="listing-body">
+          <span class="cat-tag">Mode & Couture</span>
+          <h3>Fatou Couture</h3>
+          <p style="font-size:13px; opacity:0.6; margin-top:4px;">Yopougon · ★★★★☆ (56)</p>
+          <div class="meta"><span class="price">À partir de 5 000 F</span></div>
+        </div>
+      </a>
+
+      <a href="boutique.html" class="listing-card">
+        <div class="listing-photo" style="background:var(--marigold);">🥬</div>
+        <div class="listing-body">
+          <span class="cat-tag">Épicerie & Vivrier</span>
+          <h3>Épicerie Marcory</h3>
+          <p style="font-size:13px; opacity:0.6; margin-top:4px;">Marcory · ★★★★★ (203)</p>
+          <div class="meta"><span class="price">À partir de 500 F</span></div>
+        </div>
+      </a>
+
+      <a href="boutique.html" class="listing-card">
+        <div class="listing-photo" style="background:var(--teal);">💇🏾‍♀️</div>
+        <div class="listing-body">
+          <span class="cat-tag">Beauté & Coiffure</span>
+          <h3>Salon Grâce</h3>
+          <p style="font-size:13px; opacity:0.6; margin-top:4px;">Treichville · ★★★★★ (91)</p>
+          <div class="meta"><span class="price">À partir de 3 000 F</span></div>
+        </div>
+      </a>
+
+      <a href="boutique.html" class="listing-card">
+        <div class="listing-photo" style="background:var(--magenta);">📦</div>
+        <div class="listing-body">
+          <span class="cat-tag">Services & Livraison</span>
+          <h3>Express Yopougon</h3>
+          <p style="font-size:13px; opacity:0.6; margin-top:4px;">Yopougon · ★★★★☆ (38)</p>
+          <div class="meta"><span class="price">À partir de 800 F</span></div>
+        </div>
+      </a>
+
+      <a href="boutique.html" class="listing-card">
+        <div class="listing-photo" style="background:var(--marigold);">🍲</div>
+        <div class="listing-body">
+          <span class="cat-tag">Nouba & Restauration</span>
+          <h3>Garba Chez Nanan</h3>
+          <p style="font-size:13px; opacity:0.6; margin-top:4px;">Cocody · ★★★★★ (166)</p>
+          <div class="meta"><span class="price">À partir de 700 F</span></div>
+        </div>
+      </a>
+
+      <a href="boutique.html" class="listing-card">
+        <div class="listing-photo" style="background:var(--teal);">🔧</div>
+        <div class="listing-body">
+          <span class="cat-tag">Réparation</span>
+          <h3>Électro Services</h3>
+          <p style="font-size:13px; opacity:0.6; margin-top:4px;">Marcory · ★★★★☆ (29)</p>
+          <div class="meta"><span class="price">Devis gratuit</span></div>
+        </div>
+      </a>
+
+      <a href="boutique.html" class="listing-card">
+        <div class="listing-photo" style="background:var(--magenta);">🧵</div>
+        <div class="listing-body">
+          <span class="cat-tag">Mode & Couture</span>
+          <h3>Atelier N'Zi</h3>
+          <p style="font-size:13px; opacity:0.6; margin-top:4px;">Adjamé · ★★★★★ (72)</p>
+          <div class="meta"><span class="price">À partir de 6 000 F</span></div>
+        </div>
+      </a>
+
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap foot-grid">
+    <div>
+      <div class="logo">Nzassa<span>.</span></div>
+      <p style="margin-top:14px; opacity:0.65; font-size:14px; max-width:260px;">Le marché de ton quartier, réuni sur un seul site.</p>
+    </div>
+    <div>
+      <h4>Acheter</h4>
+      <ul><li><a href="produits.html">Catégories</a></li><li><a href="boutique.html">Vendeurs</a></li><li>Suivre ma commande</li></ul>
+    </div>
+    <div>
+      <h4>Vendre</h4>
+      <ul><li><a href="devenir-vendeur.html">Ouvrir ma boutique</a></li><li>Tarifs</li><li>Aide vendeur</li></ul>
+    </div>
+    <div>
+      <h4>Nzassa</h4>
+      <ul><li>À propos</li><li>Contact</li><li>Confidentialité</li></ul>
+    </div>
+  </div>
+  <div class="wrap foot-bottom">
+    <span>© 2026 Nzassa — Projet BTS IDA</span>
+    <span>Fait avec 🧡 en Côte d'Ivoire</span>
+  </div>
+</footer>
+
+<script src="assets/script.js"></script>
+</body>
+</html>

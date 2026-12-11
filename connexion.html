@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Connexion — Nzassa</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,600;12..96,800&family=Work+Sans:wght@400;500;600;700&family=IBM+Plex+Mono:wght@500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+
+<header>
+  <div class="nav">
+    <a href="index.html" class="logo">Nzassa<span>.</span></a>
+    <ul class="nav-links">
+      <li><a href="produits.html">Catégories</a></li>
+      <li><a href="index.html#comment">Comment ça marche</a></li>
+      <li><a href="boutique.html">Vendeurs</a></li>
+    </ul>
+    <div class="nav-actions">
+      <a href="devenir-vendeur.html" class="btn btn-fill">Vendre sur Nzassa</a>
+    </div>
+    <button class="menu-toggle" aria-label="Ouvrir le menu">☰</button>
+  </div>
+</header>
+
+<div class="auth-wrap">
+  <div class="auth-card">
+    <div class="auth-tabs">
+      <div class="auth-tab active" data-tab-group="auth" data-tab-target="connexion">Connexion</div>
+      <div class="auth-tab" data-tab-group="auth" data-tab-target="inscription">Inscription</div>
+    </div>
+
+    <!-- Panneau Connexion -->
+    <div data-tab-panel="auth" data-tab-panel-name="connexion">
+      <h2>Content de te revoir</h2>
+      <p class="sub">Connecte-toi pour commander ou gérer ta boutique.</p>
+      <form onsubmit="event.preventDefault();">
+        <div class="field">
+          <label for="tel">Numéro de téléphone</label>
+          <input type="tel" id="tel" placeholder="07 00 00 00 00">
+        </div>
+        <div class="field">
+          <label for="pass">Mot de passe</label>
+          <input type="password" id="pass" placeholder="••••••••">
+        </div>
+        <button type="submit" class="btn btn-dark btn-block">Se connecter</button>
+      </form>
+      <p class="auth-note">Mot de passe oublié ? <a href="#" style="color:var(--magenta); font-weight:600;">Réinitialiser</a></p>
+    </div>
+
+    <!-- Panneau Inscription -->
+    <div data-tab-panel="auth" data-tab-panel-name="inscription" style="display:none;">
+      <h2>Crée ton compte</h2>
+      <p class="sub">Rejoins le marché de ton quartier en 2 minutes.</p>
+
+      <div class="role-toggle">
+        <div class="role-option active">🛒 Acheteur</div>
+        <div class="role-option">🏪 Vendeur</div>
+      </div>
+
+      <form onsubmit="event.preventDefault();">
+        <div class="field-row">
+          <div class="field">
+            <label for="prenom">Prénom</label>
+            <input type="text" id="prenom" placeholder="Aya">
+          </div>
+          <div class="field">
+            <label for="nom">Nom</label>
+            <input type="text" id="nom" placeholder="Koné">
+          </div>
+        </div>
+        <div class="field">
+          <label for="tel2">Numéro de téléphone</label>
+          <input type="tel" id="tel2" placeholder="07 00 00 00 00">
+        </div>
+        <div class="field">
+          <label for="quartier">Quartier</label>
+          <select id="quartier">
+            <option>Cocody</option>
+            <option>Yopougon</option>
+            <option>Marcory</option>
+            <option>Adjamé</option>
+            <option>Treichville</option>
+          </select>
+        </div>
+        <div class="field">
+          <label for="pass2">Mot de passe</label>
+          <input type="password" id="pass2" placeholder="8 caractères minimum">
+        </div>
+        <button type="submit" class="btn btn-dark btn-block">Créer mon compte</button>
+      </form>
+    </div>
+
+    <p class="auth-note">En continuant, tu acceptes les conditions d'utilisation de Nzassa.</p>
+  </div>
+</div>
+
+<footer>
+  <div class="wrap foot-bottom" style="margin-top:0; border-top:none; padding-top:24px;">
+    <span>© 2026 Nzassa — Projet BTS IDA</span>
+    <span>Fait avec 🧡 en Côte d'Ivoire</span>
+  </div>
+</footer>
+
+<script src="assets/script.js"></script>
+</body>
+</html>

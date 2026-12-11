@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Nzassa — Le marché de ton quartier, en ligne</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,600;12..96,800&family=Work+Sans:wght@400;500;600;700&family=IBM+Plex+Mono:wght@500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+
+<header>
+  <div class="nav">
+    <a href="index.html" class="logo">Nzassa<span>.</span></a>
+    <ul class="nav-links">
+      <li><a href="produits.html">Catégories</a></li>
+      <li><a href="index.html#comment">Comment ça marche</a></li>
+      <li><a href="boutique.html">Vendeurs</a></li>
+    </ul>
+    <div class="nav-actions">
+      <a href="connexion.html" class="btn btn-line">Se connecter</a>
+      <a href="devenir-vendeur.html" class="btn btn-fill">Vendre sur Nzassa</a>
+    </div>
+    <button class="menu-toggle" aria-label="Ouvrir le menu">☰</button>
+  </div>
+</header>
+
+<section class="hero">
+  <div class="wrap hero-grid">
+    <div>
+      <span class="eyebrow" style="color:var(--marigold)">Ton quartier, en ligne</span>
+      <h1>Tout ce que vend<br>ton quartier, <em>à portée<br>de main.</em></h1>
+      <p class="lead">Nouba, épiceries, couturiers, réparateurs, coiffeuses — trouve, commande et paie en Mobile Money, sans bouger de chez toi.</p>
+
+      <div class="search-card">
+        <span class="eyebrow">Trouver près de moi</span>
+        <div class="search-row">
+          <input type="text" placeholder="Attiéké, coiffure, réparation…">
+          <select>
+            <option>Cocody</option>
+            <option>Yopougon</option>
+            <option>Marcory</option>
+            <option>Adjamé</option>
+            <option>Treichville</option>
+          </select>
+          <button onclick="window.location.href='produits.html'">Chercher</button>
+        </div>
+      </div>
+
+      <div class="cta-row">
+        <a href="produits.html" class="btn btn-fill">Trouver un vendeur</a>
+        <a href="devenir-vendeur.html" class="btn btn-line">Ouvrir ma boutique</a>
+      </div>
+    </div>
+
+    <div class="stall-collage" aria-hidden="true">
+      <div class="stall-card stall-1">
+        <div class="icon">🍲</div>
+        <h3>Nouba & Restauration</h3>
+        <p>214 vendeurs actifs</p>
+      </div>
+      <div class="stall-card stall-2">
+        <div class="icon">🧵</div>
+        <h3>Mode & Couture</h3>
+        <p>132 ateliers</p>
+      </div>
+      <div class="stall-card stall-3">
+        <div class="icon">🔧</div>
+        <h3>Réparation</h3>
+        <p>89 artisans</p>
+      </div>
+    </div>
+  </div>
+
+  <div class="ticker-strip">
+    <div class="ticker-track">
+      <span class="ticker-item"><span class="dot"></span>Aya vient de vendre 3 attiéké-poisson à Cocody</span>
+      <span class="ticker-item"><span class="dot"></span>Nouvel atelier de couture listé à Yopougon</span>
+      <span class="ticker-item"><span class="dot"></span>Kouassi a réparé 2 téléphones à Adjamé</span>
+      <span class="ticker-item"><span class="dot"></span>Commande livrée en 18 min à Marcory</span>
+      <span class="ticker-item"><span class="dot"></span>Nouvelle coiffeuse disponible à Treichville</span>
+      <span class="ticker-item"><span class="dot"></span>Aya vient de vendre 3 attiéké-poisson à Cocody</span>
+      <span class="ticker-item"><span class="dot"></span>Nouvel atelier de couture listé à Yopougon</span>
+      <span class="ticker-item"><span class="dot"></span>Kouassi a réparé 2 téléphones à Adjamé</span>
+      <span class="ticker-item"><span class="dot"></span>Commande livrée en 18 min à Marcory</span>
+      <span class="ticker-item"><span class="dot"></span>Nouvelle coiffeuse disponible à Treichville</span>
+    </div>
+  </div>
+</section>
+
+<section id="categories">
+  <div class="wrap">
+    <div class="section-head">
+      <span class="eyebrow">Catégories</span>
+      <h2>Un marché entier, classé par étal</h2>
+      <p>Parcours les catégories comme tu parcourrais les allées du marché — sans la chaleur ni la foule.</p>
+    </div>
+    <div class="cat-grid">
+      <a href="produits.html" class="cat-card"><div class="icon">🍲</div><h3>Nouba & Restauration</h3><p>214 vendeurs</p></a>
+      <a href="produits.html" class="cat-card"><div class="icon">🥬</div><h3>Épicerie & Vivrier</h3><p>178 vendeurs</p></a>
+      <a href="produits.html" class="cat-card"><div class="icon">🧵</div><h3>Mode & Couture</h3><p>132 ateliers</p></a>
+      <a href="produits.html" class="cat-card"><div class="icon">💇🏾‍♀️</div><h3>Beauté & Coiffure</h3><p>96 salons</p></a>
+      <a href="produits.html" class="cat-card"><div class="icon">🔧</div><h3>Réparation & Bricolage</h3><p>89 artisans</p></a>
+      <a href="produits.html" class="cat-card"><div class="icon">📦</div><h3>Services & Livraison</h3><p>64 prestataires</p></a>
+    </div>
+  </div>
+</section>
+
+<section class="how" id="comment">
+  <div class="wrap">
+    <div class="section-head">
+      <span class="eyebrow" style="color:var(--marigold)">Comment ça marche</span>
+      <h2>Trois étapes, aucun déplacement</h2>
+      <p>Simple comme commander à la voisine — mais depuis ton téléphone.</p>
+    </div>
+    <div class="steps">
+      <div class="step">
+        <div class="num">01</div>
+        <h3>Cherche par quartier</h3>
+        <p>Filtre les vendeurs proches de toi et compare avis, prix et délais.</p>
+      </div>
+      <div class="step">
+        <div class="num">02</div>
+        <h3>Commande et paie</h3>
+        <p>Mobile Money ou paiement à la livraison, en deux clics.</p>
+      </div>
+      <div class="step">
+        <div class="num">03</div>
+        <h3>Reçois ou récupère</h3>
+        <p>Suis ta commande en temps réel jusqu'à ta porte ou ton passage.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="vendeurs">
+  <div class="wrap">
+    <div class="section-head">
+      <span class="eyebrow">Vendeurs du moment</span>
+      <h2>Ils vendent déjà sur Nzassa</h2>
+      <p>Une sélection de boutiques actives cette semaine.</p>
+    </div>
+    <div class="vendor-row">
+      <a href="boutique.html" class="vendor-card">
+        <div class="vendor-photo">A</div>
+        <div class="vendor-info">
+          <span class="quartier">Cocody</span>
+          <h3>Chez Aya</h3>
+          <p class="tag">Nouba & Restauration</p>
+          <div class="stars">★★★★★ (127)</div>
+        </div>
+      </a>
+      <a href="boutique.html" class="vendor-card">
+        <div class="vendor-photo">K</div>
+        <div class="vendor-info">
+          <span class="quartier">Adjamé</span>
+          <h3>Atelier Kouassi</h3>
+          <p class="tag">Réparation téléphones</p>
+          <div class="stars">★★★★★ (84)</div>
+        </div>
+      </a>
+      <a href="boutique.html" class="vendor-card">
+        <div class="vendor-photo">F</div>
+        <div class="vendor-info">
+          <span class="quartier">Yopougon</span>
+          <h3>Fatou Couture</h3>
+          <p class="tag">Mode & Couture</p>
+          <div class="stars">★★★★☆ (56)</div>
+        </div>
+      </a>
+      <a href="boutique.html" class="vendor-card">
+        <div class="vendor-photo">M</div>
+        <div class="vendor-info">
+          <span class="quartier">Marcory</span>
+          <h3>Épicerie Marcory</h3>
+          <p class="tag">Épicerie & Vivrier</p>
+          <div class="stars">★★★★★ (203)</div>
+        </div>
+      </a>
+    </div>
+  </div>
+</section>
+
+<section class="cta-band">
+  <div class="wrap">
+    <h2>Ouvre ta boutique sur Nzassa en 5 minutes</h2>
+    <p>Gratuit à l'inscription. Tu ne payes que quand tu vends.</p>
+    <div class="btn-row">
+      <a href="devenir-vendeur.html" class="btn btn-fill">Devenir vendeur</a>
+      <a href="#comment" class="btn btn-line">En savoir plus</a>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap foot-grid">
+    <div>
+      <div class="logo">Nzassa<span>.</span></div>
+      <p style="margin-top:14px; opacity:0.65; font-size:14px; max-width:260px;">Le marché de ton quartier, réuni sur un seul site.</p>
+    </div>
+    <div>
+      <h4>Acheter</h4>
+      <ul><li><a href="produits.html">Catégories</a></li><li><a href="boutique.html">Vendeurs</a></li><li>Suivre ma commande</li></ul>
+    </div>
+    <div>
+      <h4>Vendre</h4>
+      <ul><li><a href="devenir-vendeur.html">Ouvrir ma boutique</a></li><li>Tarifs</li><li>Aide vendeur</li></ul>
+    </div>
+    <div>
+      <h4>Nzassa</h4>
+      <ul><li>À propos</li><li>Contact</li><li>Confidentialité</li></ul>
+    </div>
+  </div>
+  <div class="wrap foot-bottom">
+    <span>© 2026 Nzassa — Projet BTS IDA</span>
+    <span>Fait avec 🧡 en Côte d'Ivoire</span>
+  </div>
+</footer>
+
+<script src="assets/script.js"></script>
+</body>
+</html>

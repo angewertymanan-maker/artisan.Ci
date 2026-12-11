@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Devenir vendeur — Nzassa</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,600;12..96,800&family=Work+Sans:wght@400;500;600;700&family=IBM+Plex+Mono:wght@500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+
+<header>
+  <div class="nav">
+    <a href="index.html" class="logo">Nzassa<span>.</span></a>
+    <ul class="nav-links">
+      <li><a href="produits.html">Catégories</a></li>
+      <li><a href="index.html#comment">Comment ça marche</a></li>
+      <li><a href="boutique.html">Vendeurs</a></li>
+    </ul>
+    <div class="nav-actions">
+      <a href="connexion.html" class="btn btn-line">Se connecter</a>
+    </div>
+    <button class="menu-toggle" aria-label="Ouvrir le menu">☰</button>
+  </div>
+</header>
+
+<section class="page-hero">
+  <div class="wrap">
+    <span class="eyebrow">Espace vendeur</span>
+    <h1>Ouvre ta boutique sur Nzassa</h1>
+    <p>Gratuit à l'inscription. Tu ne payes qu'une petite commission quand tu vends.</p>
+  </div>
+</section>
+
+<section style="padding:48px 0 90px;">
+  <div class="wrap" style="display:grid; grid-template-columns:1fr 380px; gap:40px; align-items:start;">
+
+    <div class="form-card">
+      <div class="progress-steps">
+        <span class="done"></span><span class="done"></span><span></span>
+      </div>
+      <h2>Parle-nous de ta boutique</h2>
+      <p class="sub">Étape 2 sur 3 — Informations sur ton activité</p>
+
+      <form onsubmit="event.preventDefault();">
+        <div class="field">
+          <label for="boutique-nom">Nom de la boutique</label>
+          <input type="text" id="boutique-nom" placeholder="Ex : Chez Aya">
+        </div>
+
+        <div class="field">
+          <label for="categorie">Catégorie principale</label>
+          <select id="categorie">
+            <option>Nouba & Restauration</option>
+            <option>Épicerie & Vivrier</option>
+            <option>Mode & Couture</option>
+            <option>Beauté & Coiffure</option>
+            <option>Réparation & Bricolage</option>
+            <option>Services & Livraison</option>
+          </select>
+        </div>
+
+        <div class="field-row">
+          <div class="field">
+            <label for="quartier2">Quartier</label>
+            <select id="quartier2">
+              <option>Cocody</option>
+              <option>Yopougon</option>
+              <option>Marcory</option>
+              <option>Adjamé</option>
+              <option>Treichville</option>
+            </select>
+          </div>
+          <div class="field">
+            <label for="tel3">Téléphone pro</label>
+            <input type="tel" id="tel3" placeholder="07 00 00 00 00">
+          </div>
+        </div>
+
+        <div class="field">
+          <label for="desc">Description</label>
+          <textarea id="desc" placeholder="Présente ta boutique en quelques mots : ce que tu vends, tes spécialités, tes horaires…"></textarea>
+        </div>
+
+        <div class="field">
+          <label for="paiement">Moyen de paiement Mobile Money</label>
+          <select id="paiement">
+            <option>Orange Money</option>
+            <option>MTN Money</option>
+            <option>Moov Money</option>
+            <option>Wave</option>
+          </select>
+        </div>
+
+        <button type="submit" class="btn btn-dark btn-block">Continuer</button>
+      </form>
+    </div>
+
+    <div>
+      <div class="benefit-list" style="background:var(--ink); border-radius:16px; padding:26px; color:var(--cream);">
+        <h3 style="font-family:var(--display); font-size:18px; margin-bottom:6px;">Pourquoi vendre sur Nzassa ?</h3>
+        <div class="benefit-item">
+          <span class="icon">📣</span>
+          <div><h4 style="color:var(--marigold);">Plus de visibilité</h4><p style="opacity:0.7;">Sois visible par tous les clients de ton quartier, pas seulement ceux qui passent devant.</p></div>
+        </div>
+        <div class="benefit-item">
+          <span class="icon">💳</span>
+          <div><h4 style="color:var(--marigold);">Paiement sécurisé</h4><p style="opacity:0.7;">Reçois tes paiements directement en Mobile Money, sans intermédiaire compliqué.</p></div>
+        </div>
+        <div class="benefit-item">
+          <span class="icon">📊</span>
+          <div><h4 style="color:var(--marigold);">Suivi de tes ventes</h4><p style="opacity:0.7;">Un tableau de bord simple pour suivre tes commandes et tes revenus.</p></div>
+        </div>
+        <div class="benefit-item">
+          <span class="icon">🕐</span>
+          <div><h4 style="color:var(--marigold);">Vends même fermé</h4><p style="opacity:0.7;">Les clients peuvent commander en dehors de tes heures d'ouverture physique.</p></div>
+        </div>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<footer>
+  <div class="wrap foot-grid">
+    <div>
+      <div class="logo">Nzassa<span>.</span></div>
+      <p style="margin-top:14px; opacity:0.65; font-size:14px; max-width:260px;">Le marché de ton quartier, réuni sur un seul site.</p>
+    </div>
+    <div>
+      <h4>Acheter</h4>
+      <ul><li><a href="produits.html">Catégories</a></li><li><a href="boutique.html">Vendeurs</a></li><li>Suivre ma commande</li></ul>
+    </div>
+    <div>
+      <h4>Vendre</h4>
+      <ul><li><a href="devenir-vendeur.html">Ouvrir ma boutique</a></li><li>Tarifs</li><li>Aide vendeur</li></ul>
+    </div>
+    <div>
+      <h4>Nzassa</h4>
+      <ul><li>À propos</li><li>Contact</li><li>Confidentialité</li></ul>
+    </div>
+  </div>
+  <div class="wrap foot-bottom">
+    <span>© 2026 Nzassa — Projet BTS IDA</span>
+    <span>Fait avec 🧡 en Côte d'Ivoire</span>
+  </div>
+</footer>
+
+<script src="assets/script.js"></script>
+</body>
+</html>

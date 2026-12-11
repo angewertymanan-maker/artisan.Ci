@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>MonArtisan.CI</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,600;12..96,800&family=Work+Sans:wght@400;500;600;700&family=IBM+Plex+Mono:wght@500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+
+<header>
+  <div class="nav">
+    <a href="index.html" class="logo">Arti.CI<span>.</span></a>
+    <ul class="nav-links">
+      <li><a href="produits.html">Catégories</a></li>
+      <li><a href="index.html#comment">Comment ça marche</a></li>
+      <li><a href="boutique.html" class="active">Vendeurs</a></li>
+    </ul>
+    <div class="nav-actions">
+      <a href="connexion.html" class="btn btn-line">Se connecter</a>
+      <a href="devenir-vendeur.html" class="btn btn-fill">Vendre sur Arti.CI</a>
+    </div>
+    <button class="menu-toggle" aria-label="Ouvrir le menu">☰</button>
+  </div>
+</header>
+
+<section class="shop-header">
+  <div class="wrap">
+    <div class="shop-header-row">
+      <div class="shop-avatar">A</div>
+      <div>
+        <span class="eyebrow" style="color:var(--marigold)">Nouba & Restauration</span>
+        <h1>Chez Aya</h1>
+        <div class="shop-meta">
+          <span>📍 Cocody, Angré</span>
+          <span>★★★★★ 4.9 (127 avis)</span>
+          <span>🕐 Ouvert · ferme à 22h</span>
+        </div>
+      </div>
+    </div>
+    <div class="shop-tabs">
+      <div class="shop-tab active" data-tab-group="shop" data-tab-target="produits">Produits</div>
+      <div class="shop-tab" data-tab-group="shop" data-tab-target="avis">Avis (127)</div>
+      <div class="shop-tab" data-tab-group="shop" data-tab-target="infos">Infos</div>
+    </div>
+  </div>
+</section>
+
+<section style="padding:44px 0 80px;">
+  <div class="wrap">
+
+    <!-- Panneau Produits -->
+    <div data-tab-panel="shop" data-tab-panel-name="produits">
+      <div class="product-grid">
+        <div class="product-card">
+          <div class="product-photo" style="background:var(--marigold);">🍛</div>
+          <div class="product-body">
+            <h4>Attiéké poisson braisé</h4>
+            <p class="price">1 500 F</p>
+            <button class="add-btn">Ajouter</button>
+          </div>
+        </div>
+        <div class="product-card">
+          <div class="product-photo" style="background:var(--teal);">🍢</div>
+          <div class="product-body">
+            <h4>Alloco + poulet</h4>
+            <p class="price">2 000 F</p>
+            <button class="add-btn">Ajouter</button>
+          </div>
+        </div>
+        <div class="product-card">
+          <div class="product-photo" style="background:var(--magenta);">🍚</div>
+          <div class="product-body">
+            <h4>Riz gras portion</h4>
+            <p class="price">1 000 F</p>
+            <button class="add-btn">Ajouter</button>
+          </div>
+        </div>
+        <div class="product-card">
+          <div class="product-photo" style="background:var(--marigold);">🥤</div>
+          <div class="product-body">
+            <h4>Jus de gingembre 1L</h4>
+            <p class="price">1 200 F</p>
+            <button class="add-btn">Ajouter</button>
+          </div>
+        </div>
+        <div class="product-card">
+          <div class="product-photo" style="background:var(--teal);">🍲</div>
+          <div class="product-body">
+            <h4>Garba complet</h4>
+            <p class="price">700 F</p>
+            <button class="add-btn">Ajouter</button>
+          </div>
+        </div>
+        <div class="product-card">
+          <div class="product-photo" style="background:var(--magenta);">🍗</div>
+          <div class="product-body">
+            <h4>Poulet braisé entier</h4>
+            <p class="price">4 500 F</p>
+            <button class="add-btn">Ajouter</button>
+          </div>
+        </div>
+        <div class="product-card">
+          <div class="product-photo" style="background:var(--marigold);">🥗</div>
+          <div class="product-body">
+            <h4>Salade composée</h4>
+            <p class="price">1 000 F</p>
+            <button class="add-btn">Ajouter</button>
+          </div>
+        </div>
+        <div class="product-card">
+          <div class="product-photo" style="background:var(--teal);">🍨</div>
+          <div class="product-body">
+            <h4>Dessert du jour</h4>
+            <p class="price">500 F</p>
+            <button class="add-btn">Ajouter</button>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Panneau Avis -->
+    <div data-tab-panel="shop" data-tab-panel-name="avis" style="display:none;">
+      <div class="reviews-list">
+        <div class="review-item">
+          <div class="stars">★★★★★</div>
+          <div class="review-name">Ismaël K.</div>
+          <p>Toujours frais et livré rapidement. Mon attiéké du vendredi, c'est chez Aya.</p>
+        </div>
+        <div class="review-item">
+          <div class="stars">★★★★★</div>
+          <div class="review-name">Nadège O.</div>
+          <p>Le poulet braisé est excellent et les portions sont généreuses pour le prix.</p>
+        </div>
+        <div class="review-item">
+          <div class="stars">★★★★☆</div>
+          <div class="review-name">Yann B.</div>
+          <p>Très bon rapport qualité-prix, juste un peu d'attente le week-end.</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- Panneau Infos -->
+    <div data-tab-panel="shop" data-tab-panel-name="infos" style="display:none;">
+      <div class="form-card">
+        <h2>Informations pratiques</h2>
+        <p class="sub">Tout ce qu'il faut savoir avant de commander</p>
+        <div class="benefit-list">
+          <div class="benefit-item"><span class="icon">📍</span><div><h4>Adresse</h4><p>Angré 8e Tranche, Cocody, Abidjan</p></div></div>
+          <div class="benefit-item"><span class="icon">🕐</span><div><h4>Horaires</h4><p>Tous les jours, 10h – 22h</p></div></div>
+          <div class="benefit-item"><span class="icon">💳</span><div><h4>Paiement</h4><p>Orange Money, MTN Money, Wave, espèces à la livraison</p></div></div>
+          <div class="benefit-item"><span class="icon">🚴</span><div><h4>Livraison</h4><p>15–25 min dans un rayon de 3 km</p></div></div>
+        </div>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<footer>
+  <div class="wrap foot-grid">
+    <div>
+      <div class="logo">Nzassa<span>.</span></div>
+      <p style="margin-top:14px; opacity:0.65; font-size:14px; max-width:260px;">Le marché de ton quartier, réuni sur un seul site.</p>
+    </div>
+    <div>
+      <h4>Acheter</h4>
+      <ul><li><a href="produits.html">Catégories</a></li><li><a href="boutique.html">Vendeurs</a></li><li>Suivre ma commande</li></ul>
+    </div>
+    <div>
+      <h4>Vendre</h4>
+      <ul><li><a href="devenir-vendeur.html">Ouvrir ma boutique</a></li><li>Tarifs</li><li>Aide vendeur</li></ul>
+    </div>
+    <div>
+      <h4>Nzassa</h4>
+      <ul><li>À propos</li><li>Contact</li><li>Confidentialité</li></ul>
+    </div>
+  </div>
+  <div class="wrap foot-bottom">
+    <span>© 2026 Nzassa — Projet BTS IDA</span>
+    <span>Fait avec 🧡 en Côte d'Ivoire</span>
+  </div>
+</footer>
+
+<script src="assets/script.js"></script>
+</body>
+</html>
